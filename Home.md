@@ -1,25 +1,9 @@
 # Welcome to the LoginControl wiki!  
   
-# LoginControl
-Minecraft Plugin LoginControl Repository  
-
 ## Overview  
   
 As for player login, it is a plug-in that supports variously  
 LoginControl は、プレイヤーログインに付いて、サポートをするプラグインです  
-  
-## Support  
-Open a new issue here: [https//github.com/kumaisu/LoginControl/issues](https://github.com/kumaisu/LoginControl/issues)  
-  
-## Features  
-none  
-  
-## Releases  
-Github projects have a "releases" link on their home page.  
-If you still don't see it, [click here](https://github.com/kumaisu/LoginControl/releases) for PremisesEvent releases.  
-  
-## Wikis  
-[Login Control Wiki](https://github.com/kumaisu/LoginControl/wiki)  
   
 ## Function
 1.Ability to display referenced players to console or authorized player in real time.  
@@ -46,27 +30,3 @@ If you still don't see it, [click here](https://github.com/kumaisu/LoginControl/
 2.ゴミ箱看板    [Trash Can]  
 3.死亡アナウンス（不完全）  
   
-## Usage  
-  
-/Loginlist [d:yymmdd] [u:player name] [full]  
-  
-/LoginCtl reload  
-/LoginCtl status  
-/LoginCtl info IPAddress  
-/LoginCtl chg IPAddress HostName  
-/LoginCtl add IPAddress HostName  
-/LoginCtl del IPAddress  
-/LoginCtl PingTop [MaxCount]  
-/LoginCtl count IPAddress ( num or Reset )  
-/LoginCtl search word  
-/LoginCtl checkIP  
-/LoginCtl Console [full/normal/none]  
-  
-**How to Install**  
-1.サーバーのプラグインディレクトリにLoginControl.jarを入れて起動します  
-2.一旦終了し、作成されたConfig.ymlを編集します  
-3.config設定の通りMySQLにデーターベースをCreateします  
-4.再度サーバーを起動  
-  
-Contact is Discord Kitsune#5955  
-Discord Server https://discord.gg/AgX3UxR  
