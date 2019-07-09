@@ -97,7 +97,7 @@
 　**OptError: "%$4Incorrect log display specification"**  
   
 ## 既知のIPアドレスを事前登録し、反応速度をあげる
-110.132.242.177: Snack.Kumaisu.Server
+**110.132.242.177: Snack.Kumaisu.Server**  
   
 ## CIDR Host List
 未実装に付き省略  
