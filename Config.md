@@ -74,7 +74,7 @@
 ### 二度め以降のメッセージ
 **Returning_Join_Message:**  
 　**Enabled: true**  
-  Message: "%$b%player% %$dさん、おかえりなさい！ゆっくりしていってね！"
+　**Message: "%$b%player% %$dさん、おかえりなさい！ゆっくりしていってね！"**  
   
 ### ログアウト時メッセージ  
 **Quit_Message:**  
