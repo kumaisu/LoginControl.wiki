@@ -25,11 +25,9 @@ LoginControl は、プレイヤーログインに付いて、サポートをす�
 2. Flight mode / flight [on / off]  
 3. Trash Can Signboard [Trash Can]  
 4. Death announcement (incomplete)  
-6. Daily Rewards
 
 1,ワールドスポーンテレポートコマンド ( /spawn )    
 2.フライトモード /flight [on/off]  
 3.ゴミ箱看板    [Trash Can]  
 4.死亡アナウンス（不完全）  
-5.ディリィー報酬機能  
   
